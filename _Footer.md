@@ -1,1 +1,1 @@
-[[Home]]
+© 2025 프로젝트 팀 | MIT License
